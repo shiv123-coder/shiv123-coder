@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 68" width="960" height="68" role="img" aria-label="Engineering terminal sign-off">
+  <defs>
+    <clipPath id="clip-foot">
+      <rect x="26" y="18" width="0" height="32">
+        <animate attributeName="width" values="0;640;640;0" keyTimes="0;0.35;0.96;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 13.5px; }
+      .monoB { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 13.5px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="960" height="68" rx="10" fill="#0d1117"/>
+  <rect x="10" y="8" width="940" height="52" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Top signal rail pulse -->
+  <line x1="24" y1="8" x2="936" y2="8" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="24" y="6.5" width="76" height="3" rx="1.5" fill="#38bdf8">
+    <animate attributeName="x" values="24;860;24" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="62" cy="8" r="3.5" fill="#34d399">
+    <animate attributeName="cx" values="62;898;62" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <g clip-path="url(#clip-foot)">
+    <text x="28" y="39" class="mono">
+      <tspan class="monoB" fill="#34d399">shiv@dev</tspan><tspan class="monoB" fill="#8b949e"> ~ $ </tspan><tspan fill="#e6edf3">echo "Thanks for visiting - let's engineer something reliable!"</tspan>
+    </text>
+  </g>
+  <rect x="650" y="27" width="8" height="14" fill="#38bdf8">
+    <animate attributeName="x" values="144;650;650;144" keyTimes="0;0.35;0.96;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="810" y="19" width="124" height="30" rx="8" fill="#14202e" stroke="#2d4e6e" stroke-width="1.2"/>
+  <text x="872" y="38.5" text-anchor="middle" class="monoB" fill="#38bdf8">EXIT CODE: 0</text>
+</svg>
